@@ -1,0 +1,18 @@
+# folders
+data/
+logs/
+output/
+temp/
+__pycache__/
+
+# files
+*.log
+*.tmp
+*.bak
+*.pyc
+.DS_Store
+.env
+.vscode/
+.idea/
+*.sqlite3
+*.db
